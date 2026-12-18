@@ -1,0 +1,181 @@
+loan_id,customer,industry,currency,balance,days_past_due,grade
+L00001,Customer 025,Trade,SGD,1504699.00,0,Pass
+L00002,Customer 017,Financial services,SGD,4532912.00,442,Loss
+L00003,Customer 028,Manufacturing,SGD,-5000.00,0,Pass
+L00004,Customer 019,Real estate,SGD,1672772.00,0,Pass
+L00005,Customer 043,Trade,CNY,23511544.00,0,Pass
+L00006,Customer 027,Trade,USD,2398055.00,0,Pass
+L00007,Customer 048,Manufacturing,SDG,1828662.00,0,Pass
+L00008,Customer 018,Financial services,CNY,17775939.00,0,Pass
+L00009,Customer 030,Construction,CNY,19129911.00,0,Pass
+L00010,Customer 026,Trade,USD,4250028.00,0,Pass
+L00011,Customer 011,Trade,SGD,11445131.00,0,Pass
+L00011,Customer 011,Trade,SGD,11445131.00,0,Pass
+L00013,Customer 038,Financial services,USD,2357634.00,0,Pass
+L00014,Customer 010,Transport,SGD,11309864.00,0,Pass
+L00015,Customer 003,Financial services,SGD,4371650.00,0,Pass
+L00016,Customer 006,Real estate,SGD,3940997.00,0,Pass
+L00017,Customer 017,Financial services,SGD,2003777.00,0,Pass
+L00018,Customer 043,Trade,USD,9108281.00,0,Pass
+L00019,Customer 018,Financial services,USD,14792132.00,0,Pass
+L00020,Customer 046,Manufacturing,USD,8136897.00,0,Pass
+L00021,Customer 040,Transport,SGD,6997698.00,18,Pass
+L00022,Customer 017,Financial services,CNY,70093247.00,0,Pass
+L00023,Customer 061,Trade,CNY,62324065.00,0,Pass
+L00024,Customer 004,Manufacturing,CNY,35711738.00,0,Pass
+L00025,Customer 049,Financial services,SGD,3645944.00,0,Pass
+L00026,Customer 043,Trade,SGD,11315599.00,0,Pass
+L00027,Customer 057,Trade,USD,6256275.00,0,Pass
+L00028,Customer 066,Trade,SGD,6734320.00,0,Pass
+L00029,Customer 030,Construction,HKD,53064246.00,0,Pass
+L00030,Customer 002,Real estate,SGD,1785698.00,0,Pass
+L00031,Customer 067,Trade,SGD,25758008.00,0,Pass
+L00032,Customer 057,Trade,USD,3072541.00,0,Pass
+L00033,Customer 033,Manufacturing,SGD,3228301.00,0,Pass
+L00034,Customer 026,Trade,CNY,18895705.00,27,Pass
+L00035,Customer 041,Manufacturing,SGD,2785894.00,0,Pass
+L00036,Customer 006,Real estate,USD,10756719.00,0,Pass
+L00037,Customer 022,Trade,SGD,3239486.00,0,Pass
+L00038,Customer 053,Financial services,SGD,6196434.00,0,Pass
+L00039,Customer 058,Real estate,SGD,9533463.00,0,Pass
+L00040,Customer 006,Real estate,USD,3124649.00,0,Pass
+L00041,Customer 003,Financial services,USD,4935020.00,0,Pass
+L00042,Customer 035,Manufacturing,SGD,6644453.00,0,Pass
+L00043,Customer 069,Transport,USD,7344247.00,0,Pass
+L00044,Customer 061,Trade,SGD,16974079.00,0,Pass
+L00045,Customer 069,Transport,USD,3385257.00,589,Loss
+L00046,Customer 045,Transport,USD,17214911.00,0,Pass
+L00047,Customer 021,Trade,SGD,6908958.00,0,Pass
+L00048,Customer 059,Transport,SGD,6539700.00,0,Pass
+L00049,Customer 065,Trade,CNY,84766816.00,0,Pass
+L00050,Customer 027,Trade,SGD,3428584.00,0,Pass
+L00051,Customer 012,Manufacturing,EUR,6968400.00,0,Pass
+L00052,Customer 042,Trade,SGD,5332961.00,0,Pass
+L00053,Customer 044,Trade,USD,11109559.00,0,Pass
+L00054,Customer 004,Manufacturing,SGD,12900139.00,0,Pass
+L00055,Customer 005,Real estate,SGD,2246719.00,0,Pass
+L00056,Customer 018,Financial services,USD,5925051.00,0,Pass
+L00057,Customer 057,Trade,HKD,23784525.00,0,Pass
+L00058,Customer 012,Manufacturing,USD,4616575.00,0,Pass
+L00059,Customer 022,Trade,USD,12745613.00,0,Pass
+L00060,Customer 040,Transport,USD,6909060.00,0,Pass
+L00061,Customer 019,Real estate,HKD,41950725.00,0,Pass
+L00062,Customer 026,Trade,SGD,5031960.00,339,Doubtful
+L00063,Customer 006,Real estate,USD,3022743.00,25,Pass
+L00064,Customer 016,Trade,USD,7378883.00,0,Pass
+L00065,Customer 069,Transport,USD,4631819.00,0,Pass
+L00066,Customer 064,Transport,SGD,3458943.00,0,Pass
+L00067,Customer 061,Trade,USD,1942039.00,0,Pass
+L00068,Customer 004,Manufacturing,HKD,10362781.00,0,Pass
+L00069,Customer 042,Trade,USD,3173128.00,0,Pass
+L00070,Customer 064,Transport,USD,2196798.00,0,Pass
+L00071,Customer 033,Manufacturing,USD,32894933.00,0,Pass
+L00072,Customer 003,Financial services,SGD,4491292.00,0,Pass
+L00073,Customer 021,Trade,USD,14725061.00,256,Doubtful
+L00074,Customer 028,Manufacturing,USD,15654010.00,0,Pass
+L00075,Customer 018,Financial services,SGD,25698348.00,0,Pass
+L00076,Customer 024,Trade,SGD,1943854.00,0,Pass
+L00077,Customer 034,Real estate,SGD,1557773.00,413,Loss
+L00078,Customer 070,Trade,CNY,15515686.00,0,Pass
+L00079,Customer 003,Financial services,SGD,6572637.00,0,Pass
+L00080,Customer 047,Construction,SGD,5240589.00,0,Pass
+L00081,Customer 065,Trade,EUR,5237931.00,0,Pass
+L00082,Customer 066,Trade,CNY,26269894.00,0,Pass
+L00083,Customer 015,Transport,SGD,4745647.00,0,Pass
+L00084,Customer 042,Trade,SGD,4470593.00,0,Pass
+L00085,Customer 027,Trade,USD,10018744.00,0,Pass
+L00086,Customer 059,Transport,SGD,815118.00,0,Pass
+L00087,Customer 022,Trade,SGD,9705303.00,0,Pass
+L00088,Customer 011,Trade,CNY,176936595.00,0,Pass
+L00089,Customer 052,Trade,USD,2078152.00,0,Pass
+L00090,Customer 044,Trade,CNY,99488916.00,0,Pass
+L00091,Customer 052,Trade,SGD,3220184.00,0,Pass
+L00092,Customer 048,Manufacturing,USD,9527741.00,0,Pass
+L00093,Customer 024,Trade,SGD,3319151.00,0,Pass
+L00094,Customer 002,Real estate,CNY,13593332.00,0,Pass
+L00095,Customer 039,Construction,SGD,8602655.00,0,Pass
+L00096,Customer 069,Transport,SGD,5045349.00,113,Special mention
+L00097,Customer 028,Manufacturing,USD,7796686.00,0,Pass
+L00098,Customer 052,Trade,USD,11677426.00,0,Pass
+L00099,Customer 002,Real estate,SGD,6059493.00,0,Pass
+L00100,Customer 067,Trade,USD,9702816.00,0,Pass
+L00101,Customer 006,Real estate,SGD,14247854.00,0,Pass
+L00102,Customer 022,Trade,CNY,28713219.00,0,Pass
+L00103,Customer 055,Financial services,HKD,28251601.00,0,Pass
+L00104,Customer 040,Transport,SGD,2649725.00,0,Pass
+L00105,Customer 037,Financial services,USD,14102992.00,0,Pass
+L00106,Customer 021,Trade,SGD,6020839.00,0,Pass
+L00107,Customer 041,Manufacturing,USD,13354751.00,0,Pass
+L00108,Customer 062,Manufacturing,SGD,10227396.00,0,Pass
+L00109,Customer 015,Transport,SGD,5714884.00,0,Pass
+L00110,Customer 007,Trade,SGD,2847103.00,0,Pass
+L00111,Customer 018,Financial services,USD,5390024.00,0,Pass
+L00112,Customer 054,Manufacturing,SGD,27000153.00,0,Pass
+L00113,Customer 018,Financial services,HKD,56447260.00,0,Pass
+L00114,Customer 015,Transport,USD,3593587.00,0,Pass
+L00115,Customer 046,Manufacturing,SGD,8872445.00,0,Pass
+L00116,Customer 025,Trade,USD,7837081.00,0,Pass
+L00117,Customer 032,Real estate,USD,7443997.00,0,Pass
+L00118,Customer 006,Real estate,USD,3630367.00,0,Pass
+L00119,Customer 012,Manufacturing,CNY,15202359.00,0,Pass
+L00120,Customer 048,Manufacturing,USD,4460396.00,0,Pass
+L00121,Customer 064,Transport,USD,11689752.00,0,Pass
+L00122,Customer 028,Manufacturing,SGD,9433793.00,0,Pass
+L00123,Customer 020,Real estate,SGD,3665395.00,0,Pass
+L00124,Customer 024,Trade,SGD,4617044.00,0,Pass
+L00125,Customer 042,Trade,SGD,1820530.00,0,Pass
+L00126,Customer 063,Financial services,CNY,21597325.00,0,Pass
+L00127,Customer 002,Real estate,SGD,1823517.00,0,Pass
+L00128,Customer 011,Trade,USD,5659350.00,0,Pass
+L00129,Customer 042,Trade,SGD,2775620.00,0,Pass
+L00130,Customer 042,Trade,SGD,14251277.00,0,Pass
+L00131,Customer 036,Trade,SGD,9545893.00,0,Pass
+L00132,Customer 041,Manufacturing,SGD,5103499.00,0,Pass
+L00133,Customer 047,Construction,SGD,9137606.00,0,Pass
+L00134,Customer 025,Trade,USD,4418492.00,0,Pass
+L00135,Customer 020,Real estate,CNY,30710208.00,0,Pass
+L00136,Customer 059,Transport,CNY,29454658.00,0,Pass
+L00137,Customer 038,Financial services,HKD,84456989.00,0,Pass
+L00138,Customer 009,Real estate,USD,3034617.00,0,Pass
+L00139,Customer 043,Trade,SGD,1435126.00,0,Pass
+L00140,Customer 019,Real estate,SGD,10275723.00,0,Pass
+L00141,Customer 029,Manufacturing,USD,9941590.00,0,Pass
+L00142,Customer 059,Transport,SGD,8165785.00,0,Pass
+L00143,Customer 069,Transport,CNY,7384398.00,0,Pass
+L00144,Customer 006,Real estate,SGD,17795197.00,0,Pass
+L00145,Customer 001,Manufacturing,CNY,30931883.00,0,Pass
+L00146,Customer 015,Transport,SGD,5579431.00,0,Pass
+L00147,Customer 021,Trade,EUR,4935774.00,0,Pass
+L00148,Customer 027,Trade,SGD,5624653.00,0,Pass
+L00149,Customer 008,Real estate,USD,8225513.00,0,Pass
+L00150,Customer 020,Real estate,USD,4243325.00,0,Pass
+L00151,Customer 005,Real estate,SGD,2673627.00,0,Pass
+L00152,Customer 031,Real estate,USD,5936756.00,0,Pass
+L00153,Customer 057,Trade,SGD,3392113.00,0,Pass
+L00154,Customer 040,Transport,USD,16436304.00,0,Pass
+L00155,Customer 034,Real estate,USD,12599898.00,0,Pass
+L00156,Customer 012,Manufacturing,USD,4397551.00,0,Pass
+L00157,Customer 067,Trade,USD,4276373.00,0,Pass
+L00158,Customer 054,Manufacturing,USD,3715189.00,0,Pass
+L00159,Customer 042,Trade,SGD,7688042.00,0,Pass
+L00160,Customer 007,Trade,SGD,2016510.00,0,Pass
+L00161,Customer 013,Trade,CNY,42236018.00,0,Pass
+L00162,Customer 070,Trade,CNY,9275504.00,0,Pass
+L00163,Customer 054,Manufacturing,SGD,14760586.00,0,Pass
+L00164,Customer 057,Trade,SGD,5611859.00,0,Pass
+L00165,Customer 021,Trade,HKD,84141091.00,0,Pass
+L00166,Customer 052,Trade,SGD,3689087.00,0,Pass
+L00167,Customer 009,Real estate,SGD,6810827.00,0,Pass
+L00168,Customer 051,Trade,USD,22035810.00,0,Pass
+L00169,Customer 016,Trade,USD,1996989.00,0,Pass
+L00170,Customer 061,Trade,SGD,6346793.00,0,Pass
+L00171,Customer 002,Real estate,CNY,132906955.00,0,Pass
+L00172,Customer 020,Real estate,SGD,4386102.00,0,Pass
+L00173,Customer 039,Construction,HKD,58709074.00,0,Pass
+L00174,Customer 012,Manufacturing,SGD,1383789.00,0,Pass
+L00175,Customer 043,Trade,SGD,3251898.00,0,Pass
+L00176,Customer 043,Trade,SGD,4424638.00,0,Pass
+L00177,Customer 013,Trade,SGD,6354129.00,0,Pass
+L00178,Customer 025,Trade,SGD,14839382.00,0,Pass
+L00179,Customer 012,Manufacturing,SGD,3379131.00,0,Pass
+L00180,Customer 044,Trade,HKD,30799318.00,0,Pass
